@@ -110,4 +110,3 @@ The `--period` value must be at least 60 seconds and a multiple of 60.
   metric dimensions.
 - The tool exports the CloudWatch statistic selected for each metric; it does
   not further aggregate or reinterpret datapoints.
-```
