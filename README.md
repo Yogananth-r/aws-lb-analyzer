@@ -36,8 +36,8 @@ CloudWatch metrics in the chosen region.
 1. Clone your repository:
 
    ```bash
-   git clone https://github.com/YOUR-ORG/YOUR-REPO.git
-   cd YOUR-REPO
+   git clone https://github.com/Yogananth-r/aws-lb-analyzer
+   cd aws-lb-analyzer
    ```
 
 2. Install dependencies:
